@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "46214308992",
-  "generated_at": "2026-11-29T02:07:38.513Z",
-  "collector_completed_at": "2026-11-29T02:07:57.345Z",
+  "run_id": "46252509882",
+  "generated_at": "2026-11-29T10:29:11.893Z",
+  "collector_completed_at": "2026-11-29T10:29:36.508Z",
   "health": "healthy",
   "notifications": []
 }
