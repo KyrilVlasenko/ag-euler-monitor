@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "run_id": "46559639494",
-  "generated_at": "2026-12-01T02:15:27.288Z",
-  "collector_completed_at": "2026-12-01T02:15:57.776Z",
-  "health": "degraded",
+  "run_id": "46727223051",
+  "generated_at": "2026-12-01T19:31:25.316Z",
+  "collector_completed_at": "2026-12-01T19:31:52.928Z",
+  "health": "healthy",
   "notifications": [
     {
-      "event_id": "euler-risk_alert-d601f4cde1ffbc22c46ed1f0",
-      "type": "risk_alert",
+      "event_id": "euler-recovery-2dcceb764928ab6a8dd27cf6",
+      "type": "recovery",
       "chain_id": 8453,
       "vault": "0x859160db5841e5cfb8d3f144c6b3381a85a4b410",
-      "created_at": "2026-12-01T02:15:27.288Z",
-      "message": "🚨 WETH / Base — util 95.5% (was 82.5%), kink 90.0%, threshold 92.0%\n\nCause: Unknown: utilization changed +13.1pp; missing vault event logs for the observation interval.\nConfidence: Low — Event logs unavailable\n\nLiquidity left: $7.5k | Borrow APY: 2.2% → 39.9%\nLinks: https://app.euler.finance/vault/0x859160db5841e5cfb8d3f144c6b3381a85a4b410?network=base"
+      "created_at": "2026-12-01T19:31:25.316Z",
+      "message": "✅ WETH / Base — RECOVERED: util 88.9% (was 95.5%), below threshold 92.0%.\nLiquidity available: $19.4k | Borrow APY: 2.4%\nLinks: https://app.euler.finance/vault/0x859160db5841e5cfb8d3f144c6b3381a85a4b410?network=base"
     }
   ]
 }
