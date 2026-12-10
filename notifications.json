@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "run_id": "48470062060",
-  "generated_at": "2026-12-10T04:11:43.560Z",
-  "collector_completed_at": "2026-12-10T04:12:01.166Z",
-  "health": "healthy",
-  "notifications": []
+  "run_id": "48631764778",
+  "generated_at": "2026-12-10T19:45:02.026Z",
+  "collector_completed_at": "2026-12-10T19:45:29.871Z",
+  "health": "degraded",
+  "notifications": [
+    {
+      "event_id": "euler-recovery-2ada0aeb8df1f2ae899d8c61",
+      "type": "recovery",
+      "chain_id": 1,
+      "vault": "0x2a356443fee07703266066c6bb1b11b82d8246ad",
+      "created_at": "2026-12-10T19:45:02.026Z",
+      "message": "✅ USDC / Ethereum — RECOVERED: util 83.8% (was 95.7%), below threshold 92.0%.\nLiquidity available: $58.5k | Borrow APY: 8.2%\nLinks: https://app.euler.finance/vault/0x2a356443fee07703266066c6bb1b11b82d8246ad?network=ethereum"
+    }
+  ]
 }
