@@ -1,21 +1,21 @@
-# Euler monitor — 2026-12-10T19:45:02.026Z
+# Euler monitor — 2026-12-11T10:17:46.015Z
 - Mode: production
 - Inventory rows: 104
 - Lifecycle excluded: 32
-- Risk not applicable: 13
-- Eligibility unresolved: 2
-- Deposit ineligible: 39
+- Risk not applicable: 14
+- Eligibility unresolved: 0
+- Deposit ineligible: 40
 - Deposit eligible: 18
 - Fully monitored: 18
 - Monitoring unresolved: 0
-- Total unresolved: 2
-- Coverage: degraded
+- Total unresolved: 0
+- Coverage: healthy
 - Notifications generated: 1
 - Feed output: notifications.json
 
 - Chain 1: 3/3 eligible markets monitored; risk not applicable 1; eligibility unresolved 0; monitoring unresolved 0; total unresolved 0
 - Chain 130: 6/6 eligible markets monitored; risk not applicable 0; eligibility unresolved 0; monitoring unresolved 0; total unresolved 0
-- Chain 143: 0/0 eligible markets monitored; risk not applicable 6; eligibility unresolved 2; monitoring unresolved 0; total unresolved 2
+- Chain 143: 0/0 eligible markets monitored; risk not applicable 7; eligibility unresolved 0; monitoring unresolved 0; total unresolved 0
 - Chain 8453: 9/9 eligible markets monitored; risk not applicable 6; eligibility unresolved 0; monitoring unresolved 0; total unresolved 0
 - Chain 42161: 0/0 eligible markets monitored; risk not applicable 0; eligibility unresolved 0; monitoring unresolved 0; total unresolved 0
 - Chain 59144: 0/0 eligible markets monitored; risk not applicable 0; eligibility unresolved 0; monitoring unresolved 0; total unresolved 0
@@ -26,7 +26,7 @@
 - Chain 143: endpoints 3/4 healthy, 1 quarantined; confirmed no-code 0; RPC disagreements 0; RPC unavailable events 1; unsupported contracts 0
 - Chain 8453: endpoints 3/3 healthy, 0 quarantined; confirmed no-code 0; RPC disagreements 0; RPC unavailable events 0; unsupported contracts 0
 - Chain 59144: endpoints 3/3 healthy, 0 quarantined; confirmed no-code 0; RPC disagreements 0; RPC unavailable events 0; unsupported contracts 0
-- Chain 143 0xba4dd672062de8feedb665dd4410658864483f1e: rpc-unavailable; phase canary; fallback resolved true; block 129668017; code endpoints []; empty endpoints []; error endpoints [2]; endpoint 2 failed the canonical chain canary read
+- Chain 143 0xba4dd672062de8feedb665dd4410658864483f1e: rpc-unavailable; phase canary; fallback resolved true; block 129841604; code endpoints []; empty endpoints []; error endpoints [3]; endpoint 3 failed the canonical chain canary read
 
 ## Risk not applicable (live canonical configuration)
 - 1 0xbd858dcee56df1f0cba44e6f5a469fbfec0246cd: canonical EVault has no IRM, no debt, and no configured collateral LTVs; IRM 0x0000000000000000000000000000000000000000; borrows 0; collateral LTVs 0
@@ -36,6 +36,7 @@
 - 143 0x7ad9f09b431a4c5f4cba809d449fde842192f9ec: canonical EVault has no IRM, no debt, and no configured collateral LTVs; IRM 0x0000000000000000000000000000000000000000; borrows 0; collateral LTVs 0
 - 143 0xc4fabe0b5a280163ab47e3162689a278c81df3f9: canonical EVault has no IRM, no debt, and no configured collateral LTVs; IRM 0x0000000000000000000000000000000000000000; borrows 0; collateral LTVs 0
 - 143 0xf18f3bc9440ad7940e6e2a86fd0c724add2dd0aa: canonical EVault has no IRM, no debt, and no configured collateral LTVs; IRM 0x0000000000000000000000000000000000000000; borrows 0; collateral LTVs 0
+- 143 0xf3e55a17c4c59cb70ea44973795fa8f3c3baad72: canonical EVault has no IRM, no debt, and no configured collateral LTVs; IRM 0x0000000000000000000000000000000000000000; borrows 0; collateral LTVs 0
 - 8453 0x24d633664aea3f551b2fa34fa66dd1ba52a33933: canonical EVault has no IRM, no debt, and no configured collateral LTVs; IRM 0x0000000000000000000000000000000000000000; borrows 0; collateral LTVs 0
 - 8453 0x2645cbaf62f2f336b0e988375d7e6bcab66a296c: canonical EVault has no IRM, no debt, and no configured collateral LTVs; IRM 0x0000000000000000000000000000000000000000; borrows 0; collateral LTVs 0
 - 8453 0x81744b5b5527852832f2dd3554c191d3b1342108: canonical EVault has no IRM, no debt, and no configured collateral LTVs; IRM 0x0000000000000000000000000000000000000000; borrows 0; collateral LTVs 0
@@ -43,13 +44,9 @@
 - 8453 0xd864d46c62685a6062a722afd7c8c978c410aaaf: canonical EVault has no IRM, no debt, and no configured collateral LTVs; IRM 0x0000000000000000000000000000000000000000; borrows 0; collateral LTVs 0
 - 8453 0xfab9af50f7a1cfe201cae1c15fcfddae7705ccd3: canonical EVault has no IRM, no debt, and no configured collateral LTVs; IRM 0x0000000000000000000000000000000000000000; borrows 0; collateral LTVs 0
 
-## Coverage issues
-- 143 0xf3e55a17c4c59cb70ea44973795fa8f3c3baad72 [rpc] deposit-stage RPC read failed: InvalidInputRpcError
-- 143 0x7cc566d100e81a9708fd23b18f6b92d3249430c9 [rpc] deposit-stage RPC read failed: InvalidInputRpcError
-
 ## Would-be/new notifications
 
-✅ USDC / Ethereum — RECOVERED: util 83.8% (was 95.7%), below threshold 92.0%.
-Liquidity available: $58.5k | Borrow APY: 8.2%
-Links: https://app.euler.finance/vault/0x2a356443fee07703266066c6bb1b11b82d8246ad?network=ethereum
+✅ USDC / Base — RECOVERED: util 97.0% (was 98.9%), below threshold 97.0%.
+Liquidity available: $14.7k | Borrow APY: 11.6%
+Links: https://app.euler.finance/vault/0x4c1aeda9b43efcf1da1d1755b18802aabe90f61e?network=base
 
