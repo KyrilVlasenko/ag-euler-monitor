@@ -1,17 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "49018295945",
-  "generated_at": "2026-12-12T19:47:56.030Z",
-  "collector_completed_at": "2026-12-12T19:48:20.197Z",
+  "run_id": "49088081866",
+  "generated_at": "2026-12-13T08:37:48.172Z",
+  "collector_completed_at": "2026-12-13T08:38:05.744Z",
   "health": "healthy",
-  "notifications": [
-    {
-      "event_id": "euler-recovery-e0c3774a573f316471b51f3f",
-      "type": "recovery",
-      "chain_id": 8453,
-      "vault": "0x4c1aeda9b43efcf1da1d1755b18802aabe90f61e",
-      "created_at": "2026-12-12T19:47:56.030Z",
-      "message": "✅ USDC / Base — RECOVERED: util 97.0% (was 97.9%), below threshold 97.0%.\nLiquidity available: $14.6k | Borrow APY: 11.6%\nLinks: https://app.euler.finance/vault/0x4c1aeda9b43efcf1da1d1755b18802aabe90f61e?network=base"
-    }
-  ]
+  "notifications": []
 }
