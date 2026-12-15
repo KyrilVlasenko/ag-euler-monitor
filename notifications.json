@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "run_id": "49325094518",
-  "generated_at": "2026-12-14T15:42:24.895Z",
-  "collector_completed_at": "2026-12-14T15:42:43.435Z",
-  "health": "healthy",
+  "run_id": "49542498634",
+  "generated_at": "2026-12-15T12:42:39.797Z",
+  "collector_completed_at": "2026-12-15T12:43:07.429Z",
+  "health": "degraded",
   "notifications": [
     {
-      "event_id": "euler-recovery-8dafdbc83c1338102e58feaa",
-      "type": "recovery",
+      "event_id": "euler-risk_alert-d8fb589e92dc4d71ff6c4f89",
+      "type": "risk_alert",
       "chain_id": 8453,
-      "vault": "0x4c1aeda9b43efcf1da1d1755b18802aabe90f61e",
-      "created_at": "2026-12-14T15:42:24.895Z",
-      "message": "✅ USDC / Base — RECOVERED: util 96.7% (was 97.9%), below threshold 97.0%.\nLiquidity available: $16.1k | Borrow APY: 11.3%\nLinks: https://app.euler.finance/vault/0x4c1aeda9b43efcf1da1d1755b18802aabe90f61e?network=base"
+      "vault": "0xeef57677c2fc1a930eed234e3545e750c88f6743",
+      "created_at": "2026-12-15T12:42:39.797Z",
+      "message": "🚨 USDC / Base — util 94.8% (was 67.2%), kink 90.0%, threshold 92.0%\n\nCause: Unknown: utilization changed +27.6pp; missing vault event logs for the observation interval.\nConfidence: Low — Event logs unavailable\n\nLiquidity left: $6.9k | Borrow APY: 7.8% → 14.4%\nLinks: https://app.euler.finance/vault/0xeef57677c2fc1a930eed234e3545e750c88f6743?network=base"
     }
   ]
 }
