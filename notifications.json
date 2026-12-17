@@ -1,17 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "49987778928",
-  "generated_at": "2026-12-17T05:57:14.772Z",
-  "collector_completed_at": "2026-12-17T05:57:36.164Z",
-  "health": "degraded",
-  "notifications": [
-    {
-      "event_id": "euler-risk_alert-8ae9901eecaf8132db898d96",
-      "type": "risk_alert",
-      "chain_id": 8453,
-      "vault": "0xeef57677c2fc1a930eed234e3545e750c88f6743",
-      "created_at": "2026-12-17T05:57:14.772Z",
-      "message": "🚨 USDC / Base — util 92.2% (was 86.6%), kink 90.0%, threshold 92.0%\n\nCause: Unknown: utilization changed +5.6pp; missing vault event logs for the observation interval.\nConfidence: Low — Event logs unavailable\n\nLiquidity left: $11.0k | Borrow APY: 10.1% → 11.3%\nLinks: https://app.euler.finance/vault/0xeef57677c2fc1a930eed234e3545e750c88f6743?network=base"
-    }
-  ]
+  "run_id": "50061071939",
+  "generated_at": "2026-12-17T13:13:14.763Z",
+  "collector_completed_at": "2026-12-17T13:13:35.404Z",
+  "health": "healthy",
+  "notifications": []
 }
